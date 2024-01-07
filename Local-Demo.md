@@ -1,6 +1,6 @@
-## Creare una demo locale
+### Creare una demo locale
 
-l'ambiente deve avere node.js e yarn o npm <br/>
+l'ambiente deve avere node.js e yarn o npm. In questo esempio vedremo yarn <br/>
 crea un package.json su "./vite-translate-demo-local"
 ```js
 {
@@ -32,18 +32,13 @@ crea un package.json su "./vite-translate-demo-local"
   }
 }
 ```
-## Installazione
+### Installazione
 
-via npm
-```bash
- npm install
-```
-via yarn
 ```bash
  yarn install
 ```
 
-## Ambiente Vite
+### Ambiente Vite
 Crea vite.config.js [vedi quello della demo complessa online](https://stackblitz.com/edit/vitejs-vite-reqsax?file=vite.config.js)
 ```js
 import { defineConfig } from 'vite';
@@ -75,4 +70,9 @@ export default defineConfig({
     // ... other
   ],
 });
+```
+
+### Esecuzione
+```bash
+ yarn install
 ```

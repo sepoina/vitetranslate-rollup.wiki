@@ -115,7 +115,7 @@ mkdir public/locale
 ```
 ### Esegui una build
 ```bash
-yarn run dev
+yarn run build
 ```
 
 ### Otterrai
@@ -143,7 +143,30 @@ Done in 1.56s.
   "__lngVersion__": 1704670473651,
   "main_1dufh05": "Esempio"
 }
+si tratta del file che conterrà tutte le traduzioni dei testi statici della tua react-app
+
+### Lancia un server di development
+```bash
+yarn run dev
 ```
+
+### Otterrai
+```term
+yarn run v1.22.21
+$ vite
+
+::: Vite-Translate: Start translate service in development mode, not update translation table file, make a new build for this
+
+
+  VITE v5.0.11  ready in 249 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+```
+### Apri ora  http://localhost:5173/ sul browser
+Dovresti trovare solo la scritta esempio
+
 ### Crea in public/locale/ un file chiamato en.json 
 ```json
 {
@@ -162,4 +185,4 @@ in
 <TranslateContainer predefined="en">
 ```
 
-
+La pagina ora dovrebbe contenere Example

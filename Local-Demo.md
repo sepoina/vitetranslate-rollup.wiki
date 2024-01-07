@@ -112,4 +112,26 @@ ReactDOM.createRoot(document.getElementById('root')).render(
 mkdir public
 mkdir public/locale  
 ```
-### Effetto finale
+### Esegui una build
+```bash
+yarn run dev
+```
+
+otterrai
+```term
+yarn run v1.22.21
+$ vite build
+vite v5.0.11 building for production...
+✓ 30 modules transformed.
+| Vite-Translate ---------------------------------------------
+| Load base translation table from  public/locale/it.json
+| The file public/locale/it.json not exist, i make new one.
+| Create new file.
+| Correct writing operation public/locale/it.json
+| Correct copy to dist/locale/it.json
+| ------------------------------------------------------------
+dist/index.html                  0.34 kB │ gzip:  0.24 kB
+dist/assets/index-qXieG08j.js  143.97 kB │ gzip: 46.43 kB
+✓ built in 1.15s
+Done in 1.56s.
+```

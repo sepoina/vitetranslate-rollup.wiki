@@ -88,3 +88,23 @@ export default defineConfig({
   </body>
 </html>
 ```
+
+### Crea src/main.jsx
+```jsx
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import {
+  TranslateContainer,
+  Translate,
+} from '@sepoina/vitetranslate-components';
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <TranslateContainer predefined="it">
+      <h1>
+        <Translate>Esempio</Translate>
+      </h1>
+    </TranslateContainer>
+  </React.StrictMode>
+);
+```

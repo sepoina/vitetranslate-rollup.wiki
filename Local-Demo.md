@@ -40,6 +40,7 @@ crea un package.json su "./vite-translate-demo-local"
 
 ### Ambiente Vite
 Crea vite.config.js [vedi quello della demo complessa online](https://stackblitz.com/edit/vitejs-vite-reqsax?file=vite.config.js)
+la lingua predefinita in questo esempio è 'it.json'
 ```js
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -117,7 +118,7 @@ mkdir public/locale
 yarn run dev
 ```
 
-otterrai
+### Otterrai
 ```term
 yarn run v1.22.21
 $ vite build
@@ -135,3 +136,30 @@ dist/assets/index-qXieG08j.js  143.97 kB │ gzip: 46.43 kB
 ✓ built in 1.15s
 Done in 1.56s.
 ```
+
+### Nella cartella public/locale/ verrà creato un file it.json che conterrà
+```json
+{
+  "__lngVersion__": 1704670473651,
+  "main_1dufh05": "Esempio"
+}
+```
+### Crea in public/locale/ un file chiamato en.json 
+```json
+{
+  "__lngVersion__": 1704670473651,
+  "main_1dufh05": "Example"
+}
+```
+
+### Modifica in src/main.jsx
+la riga 
+```jsx
+<TranslateContainer predefined="it">
+```
+in 
+```jsx
+<TranslateContainer predefined="en">
+```
+
+

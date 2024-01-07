@@ -109,5 +109,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
 ```
 ### Crea public/locale
 ```bash
-mkdir public                                                                                                                                                                   mkdir public/locale  
+mkdir public
+mkdir public/locale  
 ```
+### Effetto finale

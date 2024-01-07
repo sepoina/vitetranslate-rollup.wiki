@@ -143,6 +143,7 @@ Done in 1.56s.
   "__lngVersion__": 1704670473651,
   "main_1dufh05": "Esempio"
 }
+```
 si tratta del file che conterrà tutte le traduzioni dei testi statici della tua react-app
 
 ### Lancia un server di development
@@ -164,8 +165,10 @@ $ vite
   ➜  Network: use --host to expose
   ➜  press h + enter to show help
 ```
+
 ### Apri ora  http://localhost:5173/ sul browser
 Dovresti trovare solo la scritta esempio
+
 
 ### Crea in public/locale/ un file chiamato en.json 
 ```json
@@ -185,4 +188,10 @@ in
 <TranslateContainer predefined="en">
 ```
 
-La pagina ora dovrebbe contenere Example
+La pagina http://localhost:5173/ ora dovrebbe contenere Example<br/>
+
+Non ti resta che implementare un pulsante di cambio lingua. Ecco una versione semplificata di src/main.jsx con il pulsante:
+
+
+
+

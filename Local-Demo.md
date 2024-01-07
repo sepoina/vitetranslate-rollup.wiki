@@ -1,0 +1,78 @@
+## Creare una demo locale
+
+l'ambiente deve avere node.js e yarn o npm <br/>
+crea un package.json su "./vite-translate-demo-local"
+```js
+{
+  "name": "vite-translate-demo-local",
+  "private": true,
+  "version": "1.0.902",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@sepoina/vitetranslate-components": "^1.0.902",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@sepoina/vitetranslate-rollup": "^1.0.902",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^8.55.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "vite": "^5.0.8"
+  }
+}
+```
+## Installazione
+
+via npm
+```bash
+ npm install
+```
+via yarn
+```bash
+ yarn install
+```
+
+## Ambiente Vite
+Crea vite.config.js [vedi quello della demo complessa online](https://stackblitz.com/edit/vitejs-vite-reqsax?file=vite.config.js)
+```js
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import { rollupTranslate, babelTranslate } from '@sepoina/vitetranslate-rollup';
+//
+//
+export default defineConfig({
+  plugins: [
+    // Write table translation
+    rollupTranslate({
+      // predefined file usual 'xx.json' where xx iso 639-1 -> is https://en.wikipedia.org/wiki/ISO_639-1
+      PredefinedLanguage: 'it.json',
+      // workspace dir, contain src, public and dist folder
+      baseDir: __dirname,
+      // source public file before rollup usual {workspace}/public/locale/PredefinedLanguage.json
+      publicTableDir: ['public', 'locale'],
+      // distribution file after rollup usual {workspace}/dist/locale/PredefinedLanguage.json
+      distTableDir: ['dist', 'locale'],
+    }),
+    react({
+      babel: {
+        plugins: [
+          // Create table translation and inject in jsx <Translate> and _%_string_%_ costant
+          [babelTranslate, { legacy: true }],
+        ],
+      },
+    }),
+    // ... other
+  ],
+});
+```

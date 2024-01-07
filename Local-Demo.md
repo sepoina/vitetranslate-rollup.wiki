@@ -74,13 +74,12 @@ export default defineConfig({
 
 ### Crea index.html
 ```html
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
+    <title>ViteTranslate simpleDemo</title>
   </head>
   <body>
     <div id="root"></div>
@@ -107,4 +106,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     </TranslateContainer>
   </React.StrictMode>
 );
+```
+### Crea public/locale
+```bash
+mkdir public                                                                                                                                                                   mkdir public/locale  
 ```

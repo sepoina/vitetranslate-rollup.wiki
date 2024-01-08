@@ -1,5 +1,3 @@
-<iframe src="https://stackblitz.com/edit/angular?embed=1"></iframe>
-
 ### Creare una demo locale
 
 l'ambiente deve avere node.js e yarn o npm. In questo esempio vedremo yarn <br/>
@@ -227,14 +225,5 @@ function SwitchLanguageButton({newLang}) {
 }
 ```
 
-`import sdk from '@stackblitz/sdk'
-
-sdk.embedProjectId(
-  'elementOrId',
-  'vitejs-vite-ygyyax',
-  {
-    forceEmbedLayout: true,
-    openFile: 'src/main.jsx',
-    view: 'preview',
-  }
-);`
+### Vedi su StackBlitz l'esempio
+[https://stackblitz.com/edit/vitejs-vite-ygyyax?file=src%2Fmain.jsx](https://stackblitz.com/edit/vitejs-vite-ygyyax?file=src%2Fmain.jsx)

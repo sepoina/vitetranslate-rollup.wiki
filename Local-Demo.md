@@ -192,6 +192,37 @@ La pagina http://localhost:5173/ ora dovrebbe contenere Example<br/>
 
 Non ti resta che implementare un pulsante di cambio lingua. Ecco una versione semplificata di src/main.jsx con il pulsante:
 
+### Modifica src/main.jsx
+```jsx
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { useContext, useState } from 'react';
+import {
+  TranslateContainer,
+  TranslateContext,
+  Translate,
+} from '@sepoina/vitetranslate-components';
 
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <TranslateContainer predefined="it">
+      <h1>
+        <Translate>Esempio</Translate>
+      </h1>
+      <SwitchLanguageButton newLang='it'/>
+      <SwitchLanguageButton newLang='en'/>
+    </TranslateContainer>
+  </React.StrictMode>
+);
+
+function SwitchLanguageButton({newLang}) {
+  const lang = useContext(TranslateContext);
+  return (
+      <button onClick={() => lang.proposeNewLanguage({lang: newLang})}>
+      {newLang}
+      </button>
+  );
+}
+```
 
 

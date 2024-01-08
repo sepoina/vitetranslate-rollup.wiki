@@ -1,7 +1,7 @@
-### Creare una demo locale
+### Creating a Local Demo
 
-l'ambiente deve avere node.js e yarn o npm. In questo esempio vedremo yarn <br/>
-crea un package.json su "./vite-translate-demo-local"
+The environment must have Node.js and either Yarn or npm. In this example, we will use Yarn.
+Create a package.json in "./vite-translate-demo-local":
 ```js
 {
   "name": "vite-translate-demo-local",
@@ -32,15 +32,15 @@ crea un package.json su "./vite-translate-demo-local"
   }
 }
 ```
-### Installazione
+### Installation
 
 ```bash
  yarn install
 ```
 
-### Ambiente Vite
-Crea vite.config.js [vedi quello della demo complessa online](https://stackblitz.com/edit/vitejs-vite-reqsax?file=vite.config.js)
-la lingua predefinita in questo esempio è 'it.json'
+### Vite Environment
+Create vite.config.js [see demo here](https://stackblitz.com/edit/vitejs-vite-reqsax?file=vite.config.js)
+The default language in this example is 'it.json':
 ```js
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -73,7 +73,7 @@ export default defineConfig({
 });
 ```
 
-### Crea index.html
+### Create index.html
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -89,7 +89,7 @@ export default defineConfig({
 </html>
 ```
 
-### Crea src/main.jsx
+### Create src/main.jsx
 ```jsx
 import React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -108,21 +108,21 @@ ReactDOM.createRoot(document.getElementById('root')).render(
   </React.StrictMode>
 );
 ```
-### Crea public/locale
+### Create public/locale
 ```bash
 mkdir public
 mkdir public/locale  
 ```
 
-### Dovresti avere una struttura di questo tipo:
-![](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png)
+### Project Structure
+Ensure your project structure resembles the one shown in [this image](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png).
 
-### Esegui una build
+### Run build process 
 ```bash
 yarn run build
 ```
 
-### Otterrai
+### Result
 ```term
 yarn run v1.22.21
 $ vite build
@@ -141,21 +141,24 @@ dist/assets/index-qXieG08j.js  143.97 kB │ gzip: 46.43 kB
 Done in 1.56s.
 ```
 
-### Nella cartella public/locale/ verrà creato un file it.json che conterrà
+### Translation File
+A file it.json will be created in public/locale/
+it contain all static text in your app
+
 ```json
 {
   "__lngVersion__": 1704670473651,
   "main_1dufh05": "Esempio"
 }
 ```
-si tratta del file che conterrà tutte le traduzioni dei testi statici della tua react-app
 
-### Lancia un server di development
+
+### Development Server
 ```bash
 yarn run dev
 ```
 
-### Otterrai
+### Result
 ```term
 yarn run v1.22.21
 $ vite
@@ -170,11 +173,12 @@ $ vite
   ➜  press h + enter to show help
 ```
 
-### Apri ora  http://localhost:5173/ sul browser
-Dovresti trovare solo la scritta esempio
+### Visit http://localhost:5173/. You should see the text "Esempio."
 
 
-### Crea in public/locale/ un file chiamato en.json 
+
+### Create en.json
+Create a file en.json in public/locale/:
 ```json
 {
   "__lngVersion__": 1704670473651,
@@ -182,21 +186,21 @@ Dovresti trovare solo la scritta esempio
 }
 ```
 
-### Modifica in src/main.jsx
-la riga 
+### Modify src/main.jsx
+Change the line:
 ```jsx
 <TranslateContainer predefined="it">
 ```
-in 
+to:
 ```jsx
 <TranslateContainer predefined="en">
 ```
 
-La pagina http://localhost:5173/ ora dovrebbe contenere Example<br/>
+Now, the page should display "Example."<br/>
 
-Non ti resta che implementare un pulsante di cambio lingua. Ecco una versione semplificata di src/main.jsx con il pulsante:
+Modify src/main.jsx to add a language switch button:
 
-### Modifica src/main.jsx
+### Adding Language Switch Button
 ```jsx
 import React from 'react';
 import ReactDOM from 'react-dom/client';
@@ -229,5 +233,5 @@ function SwitchLanguageButton({newLang}) {
 }
 ```
 
-### Vedi su StackBlitz l'esempio
+### See Example on StackBlitz
 [https://stackblitz.com/edit/vitejs-vite-ygyyax?file=src%2Fmain.jsx](https://stackblitz.com/edit/vitejs-vite-ygyyax?file=src%2Fmain.jsx)

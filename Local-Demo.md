@@ -116,6 +116,7 @@ mkdir public/locale
 
 ### Project Structure
 Ensure your project structure resembles the one shown in [this image](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png).
+![](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png)
 
 ### Run build process 
 ```bash

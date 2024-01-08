@@ -1,3 +1,5 @@
+![](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png)
+
 ### Creare una demo locale
 
 l'ambiente deve avere node.js e yarn o npm. In questo esempio vedremo yarn <br/>

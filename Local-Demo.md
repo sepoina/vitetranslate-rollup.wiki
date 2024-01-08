@@ -115,7 +115,7 @@ mkdir public/locale
 ```
 
 ### Project Structure
-Ensure your project structure resembles the one shown in [this image](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png).
+Ensure your project structure resembles the one shown in [this image](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png).<br/>
 ![](https://github.com/sepoina/vitetranslate-rollup/blob/main/src/dev/Screenshot_20240108_002556.png)
 
 ### Run build process 
@@ -234,5 +234,5 @@ function SwitchLanguageButton({newLang}) {
 }
 ```
 
-### See Example on StackBlitz
+### See this Simple Example on StackBlitz
 [https://stackblitz.com/edit/vitejs-vite-ygyyax?file=src%2Fmain.jsx](https://stackblitz.com/edit/vitejs-vite-ygyyax?file=src%2Fmain.jsx)

@@ -225,4 +225,14 @@ function SwitchLanguageButton({newLang}) {
 }
 ```
 
+`import sdk from '@stackblitz/sdk'
 
+sdk.embedProjectId(
+  'elementOrId',
+  'vitejs-vite-ygyyax',
+  {
+    forceEmbedLayout: true,
+    openFile: 'src/main.jsx',
+    view: 'preview',
+  }
+);`

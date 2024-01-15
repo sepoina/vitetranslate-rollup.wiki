@@ -12,7 +12,7 @@ export default functin App() {
 }
 ```
 
-I due componenti indispensabili sono **TranslateContainer **e **Translate**. Il primo segna il context e probabilmente sarà alla radice della tua app. E' disponibile inoltre un oggetto **TranslateContext **che serve per cambiare la lingua corrente.
+I due componenti indispensabili sono **TranslateContainer** e **Translate**. Il primo segna il context e probabilmente sarà alla radice della tua app. E' disponibile inoltre un oggetto **TranslateContext** che serve per cambiare la lingua corrente.
 
 ### TranslateContainer
 Proprietà:
